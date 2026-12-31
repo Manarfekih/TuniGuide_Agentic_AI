@@ -10,6 +10,7 @@ The project implements two approaches to knowledge-based question answering: a t
 🎥 **[Watch TuniGuide AI — Full Project Demonstration](https://youtu.be/yuX5MkXQbdE)**
 
 
+**Note** : Project report attached in the repo "Agentic_project_Report.pdf"
 ---
 
 ## Table of Contents
