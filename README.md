@@ -315,7 +315,7 @@ Stores cultural events associated with heritage sites.
 The following diagram illustrates the database structure, including
 the primary keys, foreign keys, and relationships between the tables.
 
-![TuniGuide AI Database UML Diagram](images/database-uml.png)
+![TuniGuide AI Database UML Diagram](images/database_uml.png)
 
 **Figure: UML class diagram of the TuniGuide AI database.**
 
