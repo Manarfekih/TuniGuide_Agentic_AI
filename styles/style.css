@@ -1,0 +1,251 @@
+
+/* ================================================
+   1. MAIN APPLICATION
+================================================ */
+
+.stApp {
+    background-color: #FAF8F3;
+    color: #263238;
+}
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1350px;
+}
+
+
+/* ================================================
+   2. HERO HEADER
+================================================ */
+
+.hero {
+    background: linear-gradient(
+        120deg,
+        #B51F32 0%,
+        #D13A45 48%,
+        #176B73 100%
+    );
+    padding: 2rem 2.3rem;
+    border-radius: 20px;
+    color: white;
+    min-height: 205px;
+    box-shadow: 0 8px 25px rgba(90, 35, 35, 0.12);
+}
+
+.hero h1 {
+    font-size: 2.25rem;
+    font-weight: 750;
+    margin: 0.65rem 0;
+    color: white;
+}
+
+.hero p {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #FFF4EA;
+    margin-bottom: 1rem;
+}
+
+.hero-tag {
+    display: inline-block;
+    font-size: 0.72rem;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+    color: #FFE4B5;
+}
+
+.hero-footer {
+    font-size: 0.83rem;
+    color: #FFF0E6;
+    font-weight: 600;
+}
+
+
+/* ================================================
+   3. SECTION HEADINGS
+================================================ */
+
+.section-title {
+    color: #9E2638;
+    font-size: 1.2rem;
+    font-weight: 750;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+
+/* ================================================
+   4. AGENT CARDS
+================================================ */
+
+.agent-card {
+    background: #FFFFFF;
+    border: 1px solid #EEE4D8;
+    border-radius: 15px;
+    padding: 1.2rem;
+    min-height: 140px;
+    box-shadow: 0 4px 12px rgba(90, 60, 40, 0.045);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.agent-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(90, 60, 40, 0.09);
+}
+
+.agent-icon {
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.agent-name {
+    color: #A32337;
+    font-size: 1rem;
+    font-weight: 750;
+}
+
+.agent-description {
+    color: #718096;
+    font-size: 0.82rem;
+    line-height: 1.5;
+    margin-top: 0.4rem;
+}
+
+
+/* ================================================
+   5. WELCOME MESSAGE
+================================================ */
+
+.welcome-box {
+    background: #FFFFFF;
+    border: 1px solid #E9DCCB;
+    border-left: 5px solid #C52B3C;
+    border-radius: 15px;
+    padding: 1.5rem 1.7rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1.2rem;
+}
+
+.welcome-box h3 {
+    color: #A32337;
+    margin-bottom: 0.6rem;
+}
+
+.welcome-box p {
+    color: #64748B;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+
+/* ================================================
+   6. SIDEBAR
+================================================ */
+
+section[data-testid="stSidebar"] {
+    background-color: #172F3A;
+}
+
+section[data-testid="stSidebar"] * {
+    color: #F8F5EF;
+}
+
+section[data-testid="stSidebar"] [data-testid="stAlert"] {
+    background-color: #244653;
+    border: 1px solid #47717C;
+}
+
+section[data-testid="stSidebar"] .stButton button {
+    background-color: #C52B3C;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: 650;
+}
+
+section[data-testid="stSidebar"] .stButton button:hover {
+    background-color: #E04452;
+    color: white;
+}
+
+section[data-testid="stSidebar"] [data-testid="stRadio"] label {
+    font-weight: 650;
+}
+
+section[data-testid="stSidebar"] [data-testid="stRadio"] > div {
+    gap: 0.35rem;
+}
+
+
+/* ================================================
+   7. CHAT MESSAGES
+================================================ */
+
+[data-testid="stChatMessage"] {
+    background-color: #FFFFFF;
+    border: 1px solid #EEE6DC;
+    border-radius: 15px;
+    padding: 1rem;
+    margin-bottom: 0.8rem;
+}
+
+
+/* ================================================
+   8. CHAT INPUT
+================================================ */
+
+[data-testid="stChatInput"] {
+    border-radius: 14px;
+}
+
+[data-testid="stChatInput"] textarea {
+    background-color: #FFFFFF;
+}
+
+
+/* ================================================
+   9. EXPANDERS
+================================================ */
+
+[data-testid="stExpander"] {
+    border: 1px solid #E9DFD3;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+}
+
+
+/* ================================================
+   10. BUTTONS
+================================================ */
+
+.stButton button {
+    border-radius: 11px;
+    font-weight: 600;
+    border: 1px solid #E8D9CA;
+    background-color: #FFFFFF;
+    color: #9E2638;
+    transition: all 0.2s ease;
+}
+
+.stButton button:hover {
+    border-color: #C52B3C;
+    color: #B51F32;
+}
+
+
+/* ================================================
+   11. DIVIDERS AND BRANDING
+================================================ */
+
+hr {
+    border-color: #E8DED3;
+}
+
+#MainMenu {
+    visibility: hidden;
+}
+
+footer {
+    visibility: hidden;
+}

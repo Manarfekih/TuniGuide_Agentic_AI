@@ -1,0 +1,133 @@
+
+{
+  "version": 1,
+  "status": "verified_against_data_raw_pdfs",
+  "verification_method": "PyMuPDF page-text extraction reviewed on 2026-12-28",
+  "questions": [
+    {
+      "id": "carthage_simple_001",
+      "question": "When was Carthage inscribed as a UNESCO World Heritage Site?",
+      "category": "simple",
+      "expected_answer": "Carthage was inscribed in 1979.",
+      "expected_sources": [
+        {
+          "filename": "carthage_heritage.pdf",
+          "pages": [1]
+        }
+      ],
+      "answerable": true,
+      "evidence_status": "verified"
+    },
+    {
+      "id": "el_jem_simple_001",
+      "question": "How many spectators could the Amphitheatre of El Jem hold?",
+      "category": "simple",
+      "expected_answer": "It could hold up to 35,000 spectators.",
+      "expected_sources": [
+        {
+          "filename": "el_jem_heritage.pdf",
+          "pages": [1, 3]
+        }
+      ],
+      "answerable": true,
+      "evidence_status": "verified"
+    },
+    {
+      "id": "medina_reformulated_001",
+      "question": "What does the Medina of Tunis tell us about the city's historical importance?",
+      "category": "reformulated",
+      "expected_answer": "It reflects the interaction of architecture, urbanism, and socio-cultural and economic change, and Tunis was considered one of the greatest and wealthiest cities in the Arab world under the Almohads and Hafsids.",
+      "expected_sources": [
+        {
+          "filename": "medina_tunis_heritage.pdf",
+          "pages": [3]
+        }
+      ],
+      "answerable": true,
+      "evidence_status": "verified"
+    },
+    {
+      "id": "djerba_complex_001",
+      "question": "Explain how Djerba's settlement pattern adapted to its environment.",
+      "category": "complex",
+      "expected_answer": "Djerba developed a dispersed, low-density settlement pattern around the 9th century CE in a semi-dry, water-scarce environment. Neighbourhoods were clustered, economically self-sustainable, and connected to religious and trading places by roads. The pattern reflects environmental, socio-cultural, and economic adaptation.",
+      "expected_sources": [
+        {
+          "filename": "djerba_heritage.pdf",
+          "pages": [1, 3]
+        }
+      ],
+      "answerable": true,
+      "evidence_status": "verified"
+    },
+    {
+      "id": "carthage_complex_001",
+      "question": "Which cultures succeeded one another at Carthage, according to the document?",
+      "category": "complex",
+      "expected_answer": "The document identifies Phoenico-Punic, Roman, Paleochristian, and Arab cultures as succeeding one another at Carthage.",
+      "expected_sources": [
+        {
+          "filename": "carthage_heritage.pdf",
+          "pages": [3, 4]
+        }
+      ],
+      "answerable": true,
+      "evidence_status": "verified"
+    },
+    {
+      "id": "multi_document_001",
+      "question": "Compare the inscription years and stated UNESCO criteria for Carthage and Djerba.",
+      "category": "multi_document",
+      "expected_answer": "Carthage was inscribed in 1979 under criteria (ii), (iii), and (vi). Djerba was inscribed in 2023 under criterion (v).",
+      "expected_sources": [
+        {
+          "filename": "carthage_heritage.pdf",
+          "pages": [1]
+        },
+        {
+          "filename": "djerba_heritage.pdf",
+          "pages": [1]
+        }
+      ],
+      "answerable": true,
+      "evidence_status": "verified"
+    },
+    {
+      "id": "multi_document_002",
+      "question": "Which site is described as having about 700 historic monuments, and which site is described as having an amphitheatre that could hold 35,000 spectators?",
+      "category": "multi_document",
+      "expected_answer": "The Medina of Tunis is described as having about 700 historic monuments, while the Amphitheatre of El Jem is described as having capacity for 35,000 spectators.",
+      "expected_sources": [
+        {
+          "filename": "medina_tunis_heritage.pdf",
+          "pages": [1, 3]
+        },
+        {
+          "filename": "el_jem_heritage.pdf",
+          "pages": [1, 3]
+        }
+      ],
+      "required_sources": [
+        {
+          "filename": "medina_tunis_heritage.pdf",
+          "pages": [3]
+        },
+        {
+          "filename": "el_jem_heritage.pdf",
+          "pages": [3]
+        }
+      ],
+      "answerable": true,
+      "evidence_status": "verified"
+    },
+    {
+      "id": "unanswerable_event_001",
+      "question": "What concerts are scheduled at the Amphitheatre of El Jem next month?",
+      "category": "unanswerable",
+      "expected_answer": "The provided document does not verify any concerts scheduled for next month.",
+      "expected_sources": [],
+      "answerable": false,
+      "evidence_status": "verified"
+    }
+  ]
+}

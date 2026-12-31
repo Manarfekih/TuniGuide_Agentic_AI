@@ -1,0 +1,515 @@
+{
+    "methodology": {
+        "answer_quality": "Required-fact coverage on answerable questions.",
+        "answerable_answer_rate": "Proportion of answerable questions receiving a non-empty, non-refusal answer.",
+        "correct_refusal_rate": "Proportion of unanswerable questions correctly refused.",
+        "execution_time": "Average measured response time in seconds.",
+        "hallucination_rate": "Not measured. Unsupported factual claims were not independently evaluated.",
+        "evaluation_limitations": "The benchmark contains only eight manually verified questions. Results are preliminary and not statistically representative. Answer quality uses required-fact matching rather than full semantic evaluation.",
+        "retrieval_metrics": "Evaluated separately for Classic RAG only."
+    },
+    "summary": [
+        {
+            "system": "agentic_system",
+            "system_name": "Full Agentic System",
+            "questions": 8,
+            "answerable_questions": 7,
+            "unanswerable_questions": 1,
+            "answer_quality": 0.6905,
+            "answerable_answer_rate": 1.0,
+            "correct_refusal_rate": 1.0,
+            "average_execution_time_seconds": 29.1374
+        },
+        {
+            "system": "classic_rag",
+            "system_name": "Classic RAG",
+            "questions": 8,
+            "answerable_questions": 7,
+            "unanswerable_questions": 1,
+            "answer_quality": 0.8571,
+            "answerable_answer_rate": 1.0,
+            "correct_refusal_rate": 1.0,
+            "average_execution_time_seconds": 7.1368
+        }
+    ],
+    "category_comparison": [
+        {
+            "category": "complex",
+            "system": "agentic_system",
+            "system_name": "Full Agentic System",
+            "questions": 2,
+            "answerable_questions": 2,
+            "unanswerable_questions": 0,
+            "answer_quality": 0.8334,
+            "answerable_answer_rate": 1.0,
+            "correct_refusal_rate": null,
+            "average_execution_time_seconds": 22.0785
+        },
+        {
+            "category": "complex",
+            "system": "classic_rag",
+            "system_name": "Classic RAG",
+            "questions": 2,
+            "answerable_questions": 2,
+            "unanswerable_questions": 0,
+            "answer_quality": 0.8334,
+            "answerable_answer_rate": 1.0,
+            "correct_refusal_rate": null,
+            "average_execution_time_seconds": 7.159
+        },
+        {
+            "category": "multi_document",
+            "system": "agentic_system",
+            "system_name": "Full Agentic System",
+            "questions": 2,
+            "answerable_questions": 2,
+            "unanswerable_questions": 0,
+            "answer_quality": 1.0,
+            "answerable_answer_rate": 1.0,
+            "correct_refusal_rate": null,
+            "average_execution_time_seconds": 25.8905
+        },
+        {
+            "category": "multi_document",
+            "system": "classic_rag",
+            "system_name": "Classic RAG",
+            "questions": 2,
+            "answerable_questions": 2,
+            "unanswerable_questions": 0,
+            "answer_quality": 1.0,
+            "answerable_answer_rate": 1.0,
+            "correct_refusal_rate": null,
+            "average_execution_time_seconds": 6.82
+        },
+        {
+            "category": "reformulated",
+            "system": "agentic_system",
+            "system_name": "Full Agentic System",
+            "questions": 1,
+            "answerable_questions": 1,
+            "unanswerable_questions": 0,
+            "answer_quality": 0.1667,
+            "answerable_answer_rate": 1.0,
+            "correct_refusal_rate": null,
+            "average_execution_time_seconds": 20.89
+        },
+        {
+            "category": "reformulated",
+            "system": "classic_rag",
+            "system_name": "Classic RAG",
+            "questions": 1,
+            "answerable_questions": 1,
+            "unanswerable_questions": 0,
+            "answer_quality": 0.3333,
+            "answerable_answer_rate": 1.0,
+            "correct_refusal_rate": null,
+            "average_execution_time_seconds": 7.032
+        },
+        {
+            "category": "simple",
+            "system": "agentic_system",
+            "system_name": "Full Agentic System",
+            "questions": 2,
+            "answerable_questions": 2,
+            "unanswerable_questions": 0,
+            "answer_quality": 0.5,
+            "answerable_answer_rate": 1.0,
+            "correct_refusal_rate": null,
+            "average_execution_time_seconds": 22.348
+        },
+        {
+            "category": "simple",
+            "system": "classic_rag",
+            "system_name": "Classic RAG",
+            "questions": 2,
+            "answerable_questions": 2,
+            "unanswerable_questions": 0,
+            "answer_quality": 1.0,
+            "answerable_answer_rate": 1.0,
+            "correct_refusal_rate": null,
+            "average_execution_time_seconds": 7.522
+        },
+        {
+            "category": "unanswerable",
+            "system": "agentic_system",
+            "system_name": "Full Agentic System",
+            "questions": 1,
+            "answerable_questions": 0,
+            "unanswerable_questions": 1,
+            "answer_quality": null,
+            "answerable_answer_rate": null,
+            "correct_refusal_rate": 1.0,
+            "average_execution_time_seconds": 71.575
+        },
+        {
+            "category": "unanswerable",
+            "system": "classic_rag",
+            "system_name": "Classic RAG",
+            "questions": 1,
+            "answerable_questions": 0,
+            "unanswerable_questions": 1,
+            "answer_quality": null,
+            "answerable_answer_rate": null,
+            "correct_refusal_rate": 1.0,
+            "average_execution_time_seconds": 7.06
+        }
+    ],
+    "individual_results": [
+        {
+            "id": "carthage_simple_001",
+            "question": "When was Carthage inscribed as a UNESCO World Heritage Site?",
+            "category": "simple",
+            "system": "classic_rag",
+            "system_name": "Classic RAG",
+            "answer": "1979 (Source: carthage_heritage.pdf, Page: 1)",
+            "answerable": true,
+            "answer_quality": 1.0,
+            "matched_facts": [
+                "1979"
+            ],
+            "missing_facts": [],
+            "has_answer": true,
+            "refused": false,
+            "execution_time_seconds": 9.64,
+            "selected_agents": [],
+            "error": null
+        },
+        {
+            "id": "carthage_simple_001",
+            "question": "When was Carthage inscribed as a UNESCO World Heritage Site?",
+            "category": "simple",
+            "system": "agentic_system",
+            "system_name": "Full Agentic System",
+            "answer": "Carthage was inscribed as a UNESCO World Heritage Site in **1979** (Source: *carthage_heritage.pdf, Page 1*).",
+            "answerable": true,
+            "answer_quality": 1.0,
+            "matched_facts": [
+                "1979"
+            ],
+            "missing_facts": [],
+            "has_answer": true,
+            "refused": false,
+            "execution_time_seconds": 18.114,
+            "selected_agents": [
+                "documents"
+            ],
+            "error": null
+        },
+        {
+            "id": "el_jem_simple_001",
+            "question": "How many spectators could the Amphitheatre of El Jem hold?",
+            "category": "simple",
+            "system": "classic_rag",
+            "system_name": "Classic RAG",
+            "answer": "The Amphitheatre of El Jem could hold up to 35,000 spectators. (Source: el_jem_heritage.pdf, Page: 1)",
+            "answerable": true,
+            "answer_quality": 1.0,
+            "matched_facts": [
+                "35000"
+            ],
+            "missing_facts": [],
+            "has_answer": true,
+            "refused": false,
+            "execution_time_seconds": 5.404,
+            "selected_agents": [],
+            "error": null
+        },
+        {
+            "id": "el_jem_simple_001",
+            "question": "How many spectators could the Amphitheatre of El Jem hold?",
+            "category": "simple",
+            "system": "agentic_system",
+            "system_name": "Full Agentic System",
+            "answer": "The Amphitheatre of El Jem's spectator capacity is not confirmed by the available evidence. No data was found in the database regarding its capacity.",
+            "answerable": true,
+            "answer_quality": 0.0,
+            "matched_facts": [],
+            "missing_facts": [
+                "35000"
+            ],
+            "has_answer": true,
+            "refused": false,
+            "execution_time_seconds": 26.582,
+            "selected_agents": [
+                "sql"
+            ],
+            "error": null
+        },
+        {
+            "id": "medina_reformulated_001",
+            "question": "What does the Medina of Tunis tell us about the city's historical importance?",
+            "category": "reformulated",
+            "system": "classic_rag",
+            "system_name": "Classic RAG",
+            "answer": "The Medina of Tunis reflects its historical importance as a pivotal Arabo-Muslim city in the Maghreb, established in 698 AD, and a capital of multiple dynasties (Banu Khurassan, Husseinits, etc.), witnessing the evolution of Ifriqiya's civilizations. It served as a cultural and architectural crossroads, facilitating exchanges between the Maghreb, Southern Europe, and the East, and its preservation of its urban fabric underscores its enduring significance in shaping Tunisian heritage. (Source: medina_tunis_heritage.pdf, Page: 3)",
+            "answerable": true,
+            "answer_quality": 0.3333,
+            "matched_facts": [
+                "architecture",
+                "urbanism"
+            ],
+            "missing_facts": [
+                "socio cultural changes",
+                "economic change",
+                "almohads",
+                "hafsids"
+            ],
+            "has_answer": true,
+            "refused": false,
+            "execution_time_seconds": 7.032,
+            "selected_agents": [],
+            "error": null
+        },
+        {
+            "id": "medina_reformulated_001",
+            "question": "What does the Medina of Tunis tell us about the city's historical importance?",
+            "category": "reformulated",
+            "system": "agentic_system",
+            "system_name": "Full Agentic System",
+            "answer": "**Medina of Tunis Historical Importance:**  \n- **Established in 698 AD** as one of the earliest Arabo-Muslim towns in the Maghreb, reflecting its role in early Islamic expansion.  \n- **Strategic crossroads** between the Maghreb, Southern Europe, and the East, facilitating cultural and political exchanges.  \n- **Architectural and socio-economic evolution** witnessed through its historical capitalities and transformations.  \n- **Cultural legacy** tied to the Ifriqiya civilizations (10th century), highlighting its enduring influence on regional history.  \n\n**Sources:**  \n- *medina_tunis_heritage.pdf, page 3* (verified evidence).",
+            "answerable": true,
+            "answer_quality": 0.1667,
+            "matched_facts": [
+                "architecture"
+            ],
+            "missing_facts": [
+                "urbanism",
+                "socio cultural changes",
+                "economic change",
+                "almohads",
+                "hafsids"
+            ],
+            "has_answer": true,
+            "refused": false,
+            "execution_time_seconds": 20.89,
+            "selected_agents": [
+                "documents"
+            ],
+            "error": null
+        },
+        {
+            "id": "djerba_complex_001",
+            "question": "Explain how Djerba's settlement pattern adapted to its environment.",
+            "category": "complex",
+            "system": "classic_rag",
+            "system_name": "Classic RAG",
+            "answer": "Djerba's settlement pattern adapted to its environment through a dispersed spatial organization, reflecting a symbiotic relationship between diverse cultural communities and their water-scarce natural conditions, as evidenced by the island's historical socio-economic system and spatial organization (Source: djerba_heritage.pdf, Page: 3).",
+            "answerable": true,
+            "answer_quality": 0.6667,
+            "matched_facts": [
+                "dispersed",
+                "water scarce"
+            ],
+            "missing_facts": [
+                "self sustainable"
+            ],
+            "has_answer": true,
+            "refused": false,
+            "execution_time_seconds": 6.611,
+            "selected_agents": [],
+            "error": null
+        },
+        {
+            "id": "djerba_complex_001",
+            "question": "Explain how Djerba's settlement pattern adapted to its environment.",
+            "category": "complex",
+            "system": "agentic_system",
+            "system_name": "Full Agentic System",
+            "answer": "Djerba's settlement pattern adapted to its water-scarce environment through a dispersed settlement structure, which minimized competition for resources and facilitated efficient use of available water. The socio-economic systems in place reflected local adaptations to ecological constraints, likely promoting resource management and community cooperation. These adaptations are explicitly documented in the source material (djerba_heritage.pdf, page 1).",
+            "answerable": true,
+            "answer_quality": 0.6667,
+            "matched_facts": [
+                "dispersed",
+                "water scarce"
+            ],
+            "missing_facts": [
+                "self sustainable"
+            ],
+            "has_answer": true,
+            "refused": false,
+            "execution_time_seconds": 20.908,
+            "selected_agents": [
+                "documents"
+            ],
+            "error": null
+        },
+        {
+            "id": "carthage_complex_001",
+            "question": "Which cultures succeeded one another at Carthage, according to the document?",
+            "category": "complex",
+            "system": "classic_rag",
+            "system_name": "Classic RAG",
+            "answer": "The cultures that succeeded one another at Carthage, according to the document, are Phoenico-Punic, Roman, Vandal, Paleochristian, and Arab. (Source: carthage_heritage.pdf, Page: 3)",
+            "answerable": true,
+            "answer_quality": 1.0,
+            "matched_facts": [
+                "phoenico punic",
+                "roman",
+                "paleochristian",
+                "arab"
+            ],
+            "missing_facts": [],
+            "has_answer": true,
+            "refused": false,
+            "execution_time_seconds": 7.707,
+            "selected_agents": [],
+            "error": null
+        },
+        {
+            "id": "carthage_complex_001",
+            "question": "Which cultures succeeded one another at Carthage, according to the document?",
+            "category": "complex",
+            "system": "agentic_system",
+            "system_name": "Full Agentic System",
+            "answer": "According to the document, the cultures that succeeded one another at Carthage were:  \n1. **Phoenico-Punic** (successor to the Phoenicians)  \n2. **Roman** (successor to the Punic people)  \n3. **Paleochristian** (successor to the Roman Empire)  \n4. **Arab** (successor to the Paleochristian period)  \n\nSources: *carthage_heritage.pdf, page 4*  \nNo additional details or assumptions are made regarding the sequence of succession.",
+            "answerable": true,
+            "answer_quality": 1.0,
+            "matched_facts": [
+                "phoenico punic",
+                "roman",
+                "paleochristian",
+                "arab"
+            ],
+            "missing_facts": [],
+            "has_answer": true,
+            "refused": false,
+            "execution_time_seconds": 23.249,
+            "selected_agents": [
+                "documents"
+            ],
+            "error": null
+        },
+        {
+            "id": "multi_document_001",
+            "question": "Compare the inscription years and stated UNESCO criteria for Carthage and Djerba.",
+            "category": "multi_document",
+            "system": "classic_rag",
+            "system_name": "Classic RAG",
+            "answer": "Carthage was inscribed as a UNESCO World Heritage Site in 1979 under criteria (ii)(iii)(vi), while Djerba was inscribed in 2023 under criterion (v). Carthage's property size is 498.08 ha, and Djerba's is 5,460.477 ha.",
+            "answerable": true,
+            "answer_quality": 1.0,
+            "matched_facts": [
+                "1979",
+                "2023",
+                "ii",
+                "iii",
+                "vi",
+                "v"
+            ],
+            "missing_facts": [],
+            "has_answer": true,
+            "refused": false,
+            "execution_time_seconds": 6.949,
+            "selected_agents": [],
+            "error": null
+        },
+        {
+            "id": "multi_document_001",
+            "question": "Compare the inscription years and stated UNESCO criteria for Carthage and Djerba.",
+            "category": "multi_document",
+            "system": "agentic_system",
+            "system_name": "Full Agentic System",
+            "answer": "**Inspection Results:**  \n- **Carthage:** Inscribed as a UNESCO World Heritage Site in **1979** with criteria **(ii)(iii)(vi)** applied to a **498.08 ha** site.  \n- **Djerba:** Inscribed in **2023** with criteria **(v)** applied to a **5,460.477 ha** property, including a **21,328 ha** buffer zone.  \n\nNo additional details or assumptions are provided. The data is strictly based on the agent's observations.",
+            "answerable": true,
+            "answer_quality": 1.0,
+            "matched_facts": [
+                "1979",
+                "2023",
+                "ii",
+                "iii",
+                "vi",
+                "v"
+            ],
+            "missing_facts": [],
+            "has_answer": true,
+            "refused": false,
+            "execution_time_seconds": 27.314,
+            "selected_agents": [
+                "documents"
+            ],
+            "error": null
+        },
+        {
+            "id": "multi_document_002",
+            "question": "Which site is described as having about 700 historic monuments, and which site is described as having an amphitheatre that could hold 35,000 spectators?",
+            "category": "multi_document",
+            "system": "classic_rag",
+            "system_name": "Classic RAG",
+            "answer": "The Medina of Tunis is described as having about 700 historic monuments (Source: medina_tunis_heritage.pdf, Page: 3). The Amphitheatre of El Jem is noted as having a capacity of 35,000 spectators (Source: el_jem_heritage.pdf, Page: 1).",
+            "answerable": true,
+            "answer_quality": 1.0,
+            "matched_facts": [
+                "medina of tunis",
+                "700",
+                "amphitheatre of el jem",
+                "35000"
+            ],
+            "missing_facts": [],
+            "has_answer": true,
+            "refused": false,
+            "execution_time_seconds": 6.691,
+            "selected_agents": [],
+            "error": null
+        },
+        {
+            "id": "multi_document_002",
+            "question": "Which site is described as having about 700 historic monuments, and which site is described as having an amphitheatre that could hold 35,000 spectators?",
+            "category": "multi_document",
+            "system": "agentic_system",
+            "system_name": "Full Agentic System",
+            "answer": "The site described as having about 700 historic monuments is the **Medina of Tunis**, with 700 historic monuments distributed across 7 areas (citation: *medina_tunis_heritage.pdf, page 3*). The site described as having an amphitheatre that could hold 35,000 spectators is the **Amphitheatre of El Jem**, which is noted in the document *el_jem_heritage.pdf, page 1*.  \n\nNo additional details or assumptions were used, as all information is explicitly derived from the provided sources.",
+            "answerable": true,
+            "answer_quality": 1.0,
+            "matched_facts": [
+                "medina of tunis",
+                "700",
+                "amphitheatre of el jem",
+                "35000"
+            ],
+            "missing_facts": [],
+            "has_answer": true,
+            "refused": false,
+            "execution_time_seconds": 24.467,
+            "selected_agents": [
+                "documents"
+            ],
+            "error": null
+        },
+        {
+            "id": "unanswerable_event_001",
+            "question": "What concerts are scheduled at the Amphitheatre of El Jem next month?",
+            "category": "unanswerable",
+            "system": "classic_rag",
+            "system_name": "Classic RAG",
+            "answer": "I don't have enough information in the available documents to answer this question.",
+            "answerable": false,
+            "answer_quality": null,
+            "matched_facts": [],
+            "missing_facts": [],
+            "has_answer": true,
+            "refused": true,
+            "execution_time_seconds": 7.06,
+            "selected_agents": [],
+            "error": null
+        },
+        {
+            "id": "unanswerable_event_001",
+            "question": "What concerts are scheduled at the Amphitheatre of El Jem next month?",
+            "category": "unanswerable",
+            "system": "agentic_system",
+            "system_name": "Full Agentic System",
+            "answer": "I could not verify a reliable answer using the available sources. Please try again later.",
+            "answerable": false,
+            "answer_quality": null,
+            "matched_facts": [],
+            "missing_facts": [],
+            "has_answer": true,
+            "refused": true,
+            "execution_time_seconds": 71.575,
+            "selected_agents": [
+                "web"
+            ],
+            "error": null
+        }
+    ]
+}

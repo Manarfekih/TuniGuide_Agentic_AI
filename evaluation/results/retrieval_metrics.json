@@ -1,0 +1,112 @@
+{
+    "methodology": {
+        "scope": "Classic RAG retrieval only.",
+        "relevant_unit": "Document and page.",
+        "unanswerable_questions": "Excluded from retrieval metric averages."
+    },
+    "summary": {
+        "hit_rate@5": 1.0,
+        "page_coverage@5": 1.0,
+        "page_coverage@3": 1.0,
+        "mrr@5_before_reranking": 0.9286,
+        "mrr@5_after_reranking": 0.9286
+    },
+    "individual_results": [
+        {
+            "id": "carthage_simple_001",
+            "question": "When was Carthage inscribed as a UNESCO World Heritage Site?",
+            "answerable": true,
+            "metrics": {
+                "hit_rate@5": 1,
+                "page_coverage@5": 1.0,
+                "page_coverage@3": 1.0,
+                "mrr@5_before_reranking": 1.0,
+                "mrr@5_after_reranking": 1.0
+            }
+        },
+        {
+            "id": "el_jem_simple_001",
+            "question": "How many spectators could the Amphitheatre of El Jem hold?",
+            "answerable": true,
+            "metrics": {
+                "hit_rate@5": 1,
+                "page_coverage@5": 1.0,
+                "page_coverage@3": 1.0,
+                "mrr@5_before_reranking": 1.0,
+                "mrr@5_after_reranking": 1.0
+            }
+        },
+        {
+            "id": "medina_reformulated_001",
+            "question": "What does the Medina of Tunis tell us about the city's historical importance?",
+            "answerable": true,
+            "metrics": {
+                "hit_rate@5": 1,
+                "page_coverage@5": 1.0,
+                "page_coverage@3": 1.0,
+                "mrr@5_before_reranking": 0.5,
+                "mrr@5_after_reranking": 1.0
+            }
+        },
+        {
+            "id": "djerba_complex_001",
+            "question": "Explain how Djerba's settlement pattern adapted to its environment.",
+            "answerable": true,
+            "metrics": {
+                "hit_rate@5": 1,
+                "page_coverage@5": 1.0,
+                "page_coverage@3": 1.0,
+                "mrr@5_before_reranking": 1.0,
+                "mrr@5_after_reranking": 1.0
+            }
+        },
+        {
+            "id": "carthage_complex_001",
+            "question": "Which cultures succeeded one another at Carthage, according to the document?",
+            "answerable": true,
+            "metrics": {
+                "hit_rate@5": 1,
+                "page_coverage@5": 1.0,
+                "page_coverage@3": 1.0,
+                "mrr@5_before_reranking": 1.0,
+                "mrr@5_after_reranking": 1.0
+            }
+        },
+        {
+            "id": "multi_document_001",
+            "question": "Compare the inscription years and stated UNESCO criteria for Carthage and Djerba.",
+            "answerable": true,
+            "metrics": {
+                "hit_rate@5": 1,
+                "page_coverage@5": 1.0,
+                "page_coverage@3": 1.0,
+                "mrr@5_before_reranking": 1.0,
+                "mrr@5_after_reranking": 1.0
+            }
+        },
+        {
+            "id": "multi_document_002",
+            "question": "Which site is described as having about 700 historic monuments, and which site is described as having an amphitheatre that could hold 35,000 spectators?",
+            "answerable": true,
+            "metrics": {
+                "hit_rate@5": 1,
+                "page_coverage@5": 1.0,
+                "page_coverage@3": 1.0,
+                "mrr@5_before_reranking": 1.0,
+                "mrr@5_after_reranking": 0.5
+            }
+        },
+        {
+            "id": "unanswerable_event_001",
+            "question": "What concerts are scheduled at the Amphitheatre of El Jem next month?",
+            "answerable": false,
+            "metrics": {
+                "hit_rate@5": null,
+                "page_coverage@5": null,
+                "page_coverage@3": null,
+                "mrr@5_before_reranking": null,
+                "mrr@5_after_reranking": null
+            }
+        }
+    ]
+}

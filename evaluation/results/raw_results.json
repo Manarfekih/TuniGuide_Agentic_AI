@@ -1,0 +1,947 @@
+[
+    {
+        "id": "carthage_simple_001",
+        "question": "When was Carthage inscribed as a UNESCO World Heritage Site?",
+        "expected_sources": [
+            {
+                "filename": "carthage_heritage.pdf",
+                "pages": [
+                    1
+                ]
+            }
+        ],
+        "required_sources": [],
+        "answerable": true,
+        "classic_rag": {
+            "answer": "1979 (Source: carthage_heritage.pdf, Page: 1)",
+            "sources": [
+                [
+                    "carthage_heritage.pdf",
+                    1
+                ]
+            ],
+            "retrieved_chunks": [
+                {
+                    "id": "carthage_heritage.pdf_p1_c2",
+                    "source": "carthage_heritage.pdf",
+                    "page": 1,
+                    "score": 0.8082,
+                    "rerank_score": null
+                },
+                {
+                    "id": "carthage_heritage.pdf_p2_c1",
+                    "source": "carthage_heritage.pdf",
+                    "page": 2,
+                    "score": 0.8065,
+                    "rerank_score": null
+                },
+                {
+                    "id": "carthage_heritage.pdf_p3_c5",
+                    "source": "carthage_heritage.pdf",
+                    "page": 3,
+                    "score": 0.8029,
+                    "rerank_score": null
+                },
+                {
+                    "id": "carthage_heritage.pdf_p4_c5",
+                    "source": "carthage_heritage.pdf",
+                    "page": 4,
+                    "score": 0.8017,
+                    "rerank_score": null
+                },
+                {
+                    "id": "medina_tunis_heritage.pdf_p6_c1",
+                    "source": "medina_tunis_heritage.pdf",
+                    "page": 6,
+                    "score": 0.7868,
+                    "rerank_score": null
+                }
+            ],
+            "reranked_chunks": [
+                {
+                    "id": "carthage_heritage.pdf_p1_c2",
+                    "source": "carthage_heritage.pdf",
+                    "page": 1,
+                    "score": 0.8082,
+                    "rerank_score": 7.537733554840088
+                },
+                {
+                    "id": "carthage_heritage.pdf_p4_c5",
+                    "source": "carthage_heritage.pdf",
+                    "page": 4,
+                    "score": 0.8017,
+                    "rerank_score": 5.8699259757995605
+                },
+                {
+                    "id": "carthage_heritage.pdf_p2_c1",
+                    "source": "carthage_heritage.pdf",
+                    "page": 2,
+                    "score": 0.8065,
+                    "rerank_score": 5.101386547088623
+                }
+            ],
+            "final_context": [
+                {
+                    "id": "carthage_heritage.pdf_p1_c2",
+                    "source": "carthage_heritage.pdf",
+                    "page": 1,
+                    "score": 0.8082,
+                    "rerank_score": 7.537733554840088
+                },
+                {
+                    "id": "carthage_heritage.pdf_p4_c5",
+                    "source": "carthage_heritage.pdf",
+                    "page": 4,
+                    "score": 0.8017,
+                    "rerank_score": 5.8699259757995605
+                },
+                {
+                    "id": "carthage_heritage.pdf_p2_c1",
+                    "source": "carthage_heritage.pdf",
+                    "page": 2,
+                    "score": 0.8065,
+                    "rerank_score": 5.101386547088623
+                }
+            ],
+            "execution_time": 9.64,
+            "error": null
+        },
+        "agentic_system": {
+            "answer": "Carthage was inscribed as a UNESCO World Heritage Site in **1979** (Source: *carthage_heritage.pdf, Page 1*).",
+            "selected_agents": [
+                "documents"
+            ],
+            "execution_time": 18.114,
+            "error": null
+        }
+    },
+    {
+        "id": "el_jem_simple_001",
+        "question": "How many spectators could the Amphitheatre of El Jem hold?",
+        "expected_sources": [
+            {
+                "filename": "el_jem_heritage.pdf",
+                "pages": [
+                    1,
+                    3
+                ]
+            }
+        ],
+        "required_sources": [],
+        "answerable": true,
+        "classic_rag": {
+            "answer": "The Amphitheatre of El Jem could hold up to 35,000 spectators. (Source: el_jem_heritage.pdf, Page: 1)",
+            "sources": [
+                [
+                    "el_jem_heritage.pdf",
+                    1
+                ]
+            ],
+            "retrieved_chunks": [
+                {
+                    "id": "el_jem_heritage.pdf_p1_c0",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 1,
+                    "score": 0.7912,
+                    "rerank_score": null
+                },
+                {
+                    "id": "el_jem_heritage.pdf_p3_c3",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7769,
+                    "rerank_score": null
+                },
+                {
+                    "id": "el_jem_heritage.pdf_p4_c1",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 4,
+                    "score": 0.775,
+                    "rerank_score": null
+                },
+                {
+                    "id": "el_jem_heritage.pdf_p3_c0",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7454,
+                    "rerank_score": null
+                },
+                {
+                    "id": "el_jem_heritage.pdf_p3_c2",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7249,
+                    "rerank_score": null
+                }
+            ],
+            "reranked_chunks": [
+                {
+                    "id": "el_jem_heritage.pdf_p1_c0",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 1,
+                    "score": 0.7912,
+                    "rerank_score": 10.911591529846191
+                },
+                {
+                    "id": "el_jem_heritage.pdf_p3_c0",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7454,
+                    "rerank_score": -2.3899972438812256
+                },
+                {
+                    "id": "el_jem_heritage.pdf_p4_c1",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 4,
+                    "score": 0.775,
+                    "rerank_score": -2.5675432682037354
+                }
+            ],
+            "final_context": [
+                {
+                    "id": "el_jem_heritage.pdf_p1_c0",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 1,
+                    "score": 0.7912,
+                    "rerank_score": 10.911591529846191
+                },
+                {
+                    "id": "el_jem_heritage.pdf_p3_c0",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7454,
+                    "rerank_score": -2.3899972438812256
+                },
+                {
+                    "id": "el_jem_heritage.pdf_p4_c1",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 4,
+                    "score": 0.775,
+                    "rerank_score": -2.5675432682037354
+                }
+            ],
+            "execution_time": 5.404,
+            "error": null
+        },
+        "agentic_system": {
+            "answer": "The Amphitheatre of El Jem's spectator capacity is not confirmed by the available evidence. No data was found in the database regarding its capacity.",
+            "selected_agents": [
+                "sql"
+            ],
+            "execution_time": 26.582,
+            "error": null
+        }
+    },
+    {
+        "id": "medina_reformulated_001",
+        "question": "What does the Medina of Tunis tell us about the city's historical importance?",
+        "expected_sources": [
+            {
+                "filename": "medina_tunis_heritage.pdf",
+                "pages": [
+                    3
+                ]
+            }
+        ],
+        "required_sources": [],
+        "answerable": true,
+        "classic_rag": {
+            "answer": "The Medina of Tunis reflects its historical importance as a pivotal Arabo-Muslim city in the Maghreb, established in 698 AD, and a capital of multiple dynasties (Banu Khurassan, Husseinits, etc.), witnessing the evolution of Ifriqiya's civilizations. It served as a cultural and architectural crossroads, facilitating exchanges between the Maghreb, Southern Europe, and the East, and its preservation of its urban fabric underscores its enduring significance in shaping Tunisian heritage. (Source: medina_tunis_heritage.pdf, Page: 3)",
+            "sources": [
+                [
+                    "medina_tunis_heritage.pdf",
+                    3
+                ]
+            ],
+            "retrieved_chunks": [
+                {
+                    "id": "medina_tunis_heritage.pdf_p4_c0",
+                    "source": "medina_tunis_heritage.pdf",
+                    "page": 4,
+                    "score": 0.8248,
+                    "rerank_score": null
+                },
+                {
+                    "id": "medina_tunis_heritage.pdf_p3_c0",
+                    "source": "medina_tunis_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7981,
+                    "rerank_score": null
+                },
+                {
+                    "id": "medina_tunis_heritage.pdf_p4_c1",
+                    "source": "medina_tunis_heritage.pdf",
+                    "page": 4,
+                    "score": 0.7952,
+                    "rerank_score": null
+                },
+                {
+                    "id": "medina_tunis_heritage.pdf_p1_c0",
+                    "source": "medina_tunis_heritage.pdf",
+                    "page": 1,
+                    "score": 0.7875,
+                    "rerank_score": null
+                },
+                {
+                    "id": "medina_tunis_heritage.pdf_p3_c1",
+                    "source": "medina_tunis_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7847,
+                    "rerank_score": null
+                }
+            ],
+            "reranked_chunks": [
+                {
+                    "id": "medina_tunis_heritage.pdf_p3_c0",
+                    "source": "medina_tunis_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7981,
+                    "rerank_score": 5.034528732299805
+                },
+                {
+                    "id": "medina_tunis_heritage.pdf_p4_c0",
+                    "source": "medina_tunis_heritage.pdf",
+                    "page": 4,
+                    "score": 0.8248,
+                    "rerank_score": 3.9213664531707764
+                },
+                {
+                    "id": "medina_tunis_heritage.pdf_p4_c1",
+                    "source": "medina_tunis_heritage.pdf",
+                    "page": 4,
+                    "score": 0.7952,
+                    "rerank_score": 2.5418436527252197
+                }
+            ],
+            "final_context": [
+                {
+                    "id": "medina_tunis_heritage.pdf_p3_c0",
+                    "source": "medina_tunis_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7981,
+                    "rerank_score": 5.034528732299805
+                },
+                {
+                    "id": "medina_tunis_heritage.pdf_p4_c0",
+                    "source": "medina_tunis_heritage.pdf",
+                    "page": 4,
+                    "score": 0.8248,
+                    "rerank_score": 3.9213664531707764
+                },
+                {
+                    "id": "medina_tunis_heritage.pdf_p4_c1",
+                    "source": "medina_tunis_heritage.pdf",
+                    "page": 4,
+                    "score": 0.7952,
+                    "rerank_score": 2.5418436527252197
+                }
+            ],
+            "execution_time": 7.032,
+            "error": null
+        },
+        "agentic_system": {
+            "answer": "**Medina of Tunis Historical Importance:**  \n- **Established in 698 AD** as one of the earliest Arabo-Muslim towns in the Maghreb, reflecting its role in early Islamic expansion.  \n- **Strategic crossroads** between the Maghreb, Southern Europe, and the East, facilitating cultural and political exchanges.  \n- **Architectural and socio-economic evolution** witnessed through its historical capitalities and transformations.  \n- **Cultural legacy** tied to the Ifriqiya civilizations (10th century), highlighting its enduring influence on regional history.  \n\n**Sources:**  \n- *medina_tunis_heritage.pdf, page 3* (verified evidence).",
+            "selected_agents": [
+                "documents"
+            ],
+            "execution_time": 20.89,
+            "error": null
+        }
+    },
+    {
+        "id": "djerba_complex_001",
+        "question": "Explain how Djerba's settlement pattern adapted to its environment.",
+        "expected_sources": [
+            {
+                "filename": "djerba_heritage.pdf",
+                "pages": [
+                    1,
+                    3
+                ]
+            }
+        ],
+        "required_sources": [],
+        "answerable": true,
+        "classic_rag": {
+            "answer": "Djerba's settlement pattern adapted to its environment through a dispersed spatial organization, reflecting a symbiotic relationship between diverse cultural communities and their water-scarce natural conditions, as evidenced by the island's historical socio-economic system and spatial organization (Source: djerba_heritage.pdf, Page: 3).",
+            "sources": [
+                [
+                    "djerba_heritage.pdf",
+                    3
+                ]
+            ],
+            "retrieved_chunks": [
+                {
+                    "id": "djerba_heritage.pdf_p1_c2",
+                    "source": "djerba_heritage.pdf",
+                    "page": 1,
+                    "score": 0.8606,
+                    "rerank_score": null
+                },
+                {
+                    "id": "djerba_heritage.pdf_p4_c3",
+                    "source": "djerba_heritage.pdf",
+                    "page": 4,
+                    "score": 0.8568,
+                    "rerank_score": null
+                },
+                {
+                    "id": "djerba_heritage.pdf_p6_c1",
+                    "source": "djerba_heritage.pdf",
+                    "page": 6,
+                    "score": 0.8261,
+                    "rerank_score": null
+                },
+                {
+                    "id": "djerba_heritage.pdf_p3_c0",
+                    "source": "djerba_heritage.pdf",
+                    "page": 3,
+                    "score": 0.8108,
+                    "rerank_score": null
+                },
+                {
+                    "id": "djerba_heritage.pdf_p3_c1",
+                    "source": "djerba_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7949,
+                    "rerank_score": null
+                }
+            ],
+            "reranked_chunks": [
+                {
+                    "id": "djerba_heritage.pdf_p1_c2",
+                    "source": "djerba_heritage.pdf",
+                    "page": 1,
+                    "score": 0.8606,
+                    "rerank_score": 8.716416358947754
+                },
+                {
+                    "id": "djerba_heritage.pdf_p3_c0",
+                    "source": "djerba_heritage.pdf",
+                    "page": 3,
+                    "score": 0.8108,
+                    "rerank_score": 5.5529046058654785
+                },
+                {
+                    "id": "djerba_heritage.pdf_p3_c1",
+                    "source": "djerba_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7949,
+                    "rerank_score": 4.95534610748291
+                }
+            ],
+            "final_context": [
+                {
+                    "id": "djerba_heritage.pdf_p1_c2",
+                    "source": "djerba_heritage.pdf",
+                    "page": 1,
+                    "score": 0.8606,
+                    "rerank_score": 8.716416358947754
+                },
+                {
+                    "id": "djerba_heritage.pdf_p3_c0",
+                    "source": "djerba_heritage.pdf",
+                    "page": 3,
+                    "score": 0.8108,
+                    "rerank_score": 5.5529046058654785
+                },
+                {
+                    "id": "djerba_heritage.pdf_p3_c1",
+                    "source": "djerba_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7949,
+                    "rerank_score": 4.95534610748291
+                }
+            ],
+            "execution_time": 6.611,
+            "error": null
+        },
+        "agentic_system": {
+            "answer": "Djerba's settlement pattern adapted to its water-scarce environment through a dispersed settlement structure, which minimized competition for resources and facilitated efficient use of available water. The socio-economic systems in place reflected local adaptations to ecological constraints, likely promoting resource management and community cooperation. These adaptations are explicitly documented in the source material (djerba_heritage.pdf, page 1).",
+            "selected_agents": [
+                "documents"
+            ],
+            "execution_time": 20.908,
+            "error": null
+        }
+    },
+    {
+        "id": "carthage_complex_001",
+        "question": "Which cultures succeeded one another at Carthage, according to the document?",
+        "expected_sources": [
+            {
+                "filename": "carthage_heritage.pdf",
+                "pages": [
+                    3,
+                    4
+                ]
+            }
+        ],
+        "required_sources": [],
+        "answerable": true,
+        "classic_rag": {
+            "answer": "The cultures that succeeded one another at Carthage, according to the document, are Phoenico-Punic, Roman, Vandal, Paleochristian, and Arab. (Source: carthage_heritage.pdf, Page: 3)",
+            "sources": [
+                [
+                    "carthage_heritage.pdf",
+                    3
+                ]
+            ],
+            "retrieved_chunks": [
+                {
+                    "id": "carthage_heritage.pdf_p4_c1",
+                    "source": "carthage_heritage.pdf",
+                    "page": 4,
+                    "score": 0.7741,
+                    "rerank_score": null
+                },
+                {
+                    "id": "carthage_heritage.pdf_p3_c0",
+                    "source": "carthage_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7682,
+                    "rerank_score": null
+                },
+                {
+                    "id": "carthage_heritage.pdf_p3_c2",
+                    "source": "carthage_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7643,
+                    "rerank_score": null
+                },
+                {
+                    "id": "carthage_heritage.pdf_p1_c1",
+                    "source": "carthage_heritage.pdf",
+                    "page": 1,
+                    "score": 0.7612,
+                    "rerank_score": null
+                },
+                {
+                    "id": "carthage_heritage.pdf_p3_c4",
+                    "source": "carthage_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7495,
+                    "rerank_score": null
+                }
+            ],
+            "reranked_chunks": [
+                {
+                    "id": "carthage_heritage.pdf_p4_c1",
+                    "source": "carthage_heritage.pdf",
+                    "page": 4,
+                    "score": 0.7741,
+                    "rerank_score": 10.095587730407715
+                },
+                {
+                    "id": "carthage_heritage.pdf_p3_c2",
+                    "source": "carthage_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7643,
+                    "rerank_score": -1.6137794256210327
+                },
+                {
+                    "id": "carthage_heritage.pdf_p3_c0",
+                    "source": "carthage_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7682,
+                    "rerank_score": -1.6933417320251465
+                }
+            ],
+            "final_context": [
+                {
+                    "id": "carthage_heritage.pdf_p4_c1",
+                    "source": "carthage_heritage.pdf",
+                    "page": 4,
+                    "score": 0.7741,
+                    "rerank_score": 10.095587730407715
+                },
+                {
+                    "id": "carthage_heritage.pdf_p3_c2",
+                    "source": "carthage_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7643,
+                    "rerank_score": -1.6137794256210327
+                },
+                {
+                    "id": "carthage_heritage.pdf_p3_c0",
+                    "source": "carthage_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7682,
+                    "rerank_score": -1.6933417320251465
+                }
+            ],
+            "execution_time": 7.707,
+            "error": null
+        },
+        "agentic_system": {
+            "answer": "According to the document, the cultures that succeeded one another at Carthage were:  \n1. **Phoenico-Punic** (successor to the Phoenicians)  \n2. **Roman** (successor to the Punic people)  \n3. **Paleochristian** (successor to the Roman Empire)  \n4. **Arab** (successor to the Paleochristian period)  \n\nSources: *carthage_heritage.pdf, page 4*  \nNo additional details or assumptions are made regarding the sequence of succession.",
+            "selected_agents": [
+                "documents"
+            ],
+            "execution_time": 23.249,
+            "error": null
+        }
+    },
+    {
+        "id": "multi_document_001",
+        "question": "Compare the inscription years and stated UNESCO criteria for Carthage and Djerba.",
+        "expected_sources": [
+            {
+                "filename": "carthage_heritage.pdf",
+                "pages": [
+                    1
+                ]
+            },
+            {
+                "filename": "djerba_heritage.pdf",
+                "pages": [
+                    1
+                ]
+            }
+        ],
+        "required_sources": [],
+        "answerable": true,
+        "classic_rag": {
+            "answer": "Carthage was inscribed as a UNESCO World Heritage Site in 1979 under criteria (ii)(iii)(vi), while Djerba was inscribed in 2023 under criterion (v). Carthage's property size is 498.08 ha, and Djerba's is 5,460.477 ha.",
+            "sources": [],
+            "retrieved_chunks": [
+                {
+                    "id": "djerba_heritage.pdf_p1_c3",
+                    "source": "djerba_heritage.pdf",
+                    "page": 1,
+                    "score": 0.7847,
+                    "rerank_score": null
+                },
+                {
+                    "id": "carthage_heritage.pdf_p2_c1",
+                    "source": "carthage_heritage.pdf",
+                    "page": 2,
+                    "score": 0.783,
+                    "rerank_score": null
+                },
+                {
+                    "id": "djerba_heritage.pdf_p2_c1",
+                    "source": "djerba_heritage.pdf",
+                    "page": 2,
+                    "score": 0.7715,
+                    "rerank_score": null
+                },
+                {
+                    "id": "carthage_heritage.pdf_p1_c2",
+                    "source": "carthage_heritage.pdf",
+                    "page": 1,
+                    "score": 0.7624,
+                    "rerank_score": null
+                },
+                {
+                    "id": "carthage_heritage.pdf_p3_c5",
+                    "source": "carthage_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7549,
+                    "rerank_score": null
+                }
+            ],
+            "reranked_chunks": [
+                {
+                    "id": "carthage_heritage.pdf_p1_c2",
+                    "source": "carthage_heritage.pdf",
+                    "page": 1,
+                    "score": 0.7624,
+                    "rerank_score": 0.946943461894989
+                },
+                {
+                    "id": "djerba_heritage.pdf_p1_c3",
+                    "source": "djerba_heritage.pdf",
+                    "page": 1,
+                    "score": 0.7847,
+                    "rerank_score": -0.36374950408935547
+                },
+                {
+                    "id": "carthage_heritage.pdf_p3_c5",
+                    "source": "carthage_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7549,
+                    "rerank_score": -2.443399667739868
+                }
+            ],
+            "final_context": [
+                {
+                    "id": "carthage_heritage.pdf_p1_c2",
+                    "source": "carthage_heritage.pdf",
+                    "page": 1,
+                    "score": 0.7624,
+                    "rerank_score": 0.946943461894989
+                },
+                {
+                    "id": "djerba_heritage.pdf_p1_c3",
+                    "source": "djerba_heritage.pdf",
+                    "page": 1,
+                    "score": 0.7847,
+                    "rerank_score": -0.36374950408935547
+                },
+                {
+                    "id": "carthage_heritage.pdf_p3_c5",
+                    "source": "carthage_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7549,
+                    "rerank_score": -2.443399667739868
+                }
+            ],
+            "execution_time": 6.949,
+            "error": null
+        },
+        "agentic_system": {
+            "answer": "**Inspection Results:**  \n- **Carthage:** Inscribed as a UNESCO World Heritage Site in **1979** with criteria **(ii)(iii)(vi)** applied to a **498.08 ha** site.  \n- **Djerba:** Inscribed in **2023** with criteria **(v)** applied to a **5,460.477 ha** property, including a **21,328 ha** buffer zone.  \n\nNo additional details or assumptions are provided. The data is strictly based on the agent's observations.",
+            "selected_agents": [
+                "documents"
+            ],
+            "execution_time": 27.314,
+            "error": null
+        }
+    },
+    {
+        "id": "multi_document_002",
+        "question": "Which site is described as having about 700 historic monuments, and which site is described as having an amphitheatre that could hold 35,000 spectators?",
+        "expected_sources": [
+            {
+                "filename": "medina_tunis_heritage.pdf",
+                "pages": [
+                    1,
+                    3
+                ]
+            },
+            {
+                "filename": "el_jem_heritage.pdf",
+                "pages": [
+                    1,
+                    3
+                ]
+            }
+        ],
+        "required_sources": [
+            {
+                "filename": "medina_tunis_heritage.pdf",
+                "pages": [
+                    3
+                ]
+            },
+            {
+                "filename": "el_jem_heritage.pdf",
+                "pages": [
+                    3
+                ]
+            }
+        ],
+        "answerable": true,
+        "classic_rag": {
+            "answer": "The Medina of Tunis is described as having about 700 historic monuments (Source: medina_tunis_heritage.pdf, Page: 3). The Amphitheatre of El Jem is noted as having a capacity of 35,000 spectators (Source: el_jem_heritage.pdf, Page: 1).",
+            "sources": [
+                [
+                    "el_jem_heritage.pdf",
+                    1
+                ],
+                [
+                    "medina_tunis_heritage.pdf",
+                    3
+                ]
+            ],
+            "retrieved_chunks": [
+                {
+                    "id": "el_jem_heritage.pdf_p3_c1",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7795,
+                    "rerank_score": null
+                },
+                {
+                    "id": "el_jem_heritage.pdf_p3_c3",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7124,
+                    "rerank_score": null
+                },
+                {
+                    "id": "medina_tunis_heritage.pdf_p3_c3",
+                    "source": "medina_tunis_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7072,
+                    "rerank_score": null
+                },
+                {
+                    "id": "el_jem_heritage.pdf_p1_c0",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 1,
+                    "score": 0.6889,
+                    "rerank_score": null
+                },
+                {
+                    "id": "el_jem_heritage.pdf_p3_c0",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 3,
+                    "score": 0.6829,
+                    "rerank_score": null
+                }
+            ],
+            "reranked_chunks": [
+                {
+                    "id": "el_jem_heritage.pdf_p1_c0",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 1,
+                    "score": 0.6889,
+                    "rerank_score": 1.1677228212356567
+                },
+                {
+                    "id": "medina_tunis_heritage.pdf_p3_c3",
+                    "source": "medina_tunis_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7072,
+                    "rerank_score": 0.9039239883422852
+                },
+                {
+                    "id": "el_jem_heritage.pdf_p3_c1",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7795,
+                    "rerank_score": -0.4033477008342743
+                }
+            ],
+            "final_context": [
+                {
+                    "id": "el_jem_heritage.pdf_p1_c0",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 1,
+                    "score": 0.6889,
+                    "rerank_score": 1.1677228212356567
+                },
+                {
+                    "id": "medina_tunis_heritage.pdf_p3_c3",
+                    "source": "medina_tunis_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7072,
+                    "rerank_score": 0.9039239883422852
+                },
+                {
+                    "id": "el_jem_heritage.pdf_p3_c1",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7795,
+                    "rerank_score": -0.4033477008342743
+                }
+            ],
+            "execution_time": 6.691,
+            "error": null
+        },
+        "agentic_system": {
+            "answer": "The site described as having about 700 historic monuments is the **Medina of Tunis**, with 700 historic monuments distributed across 7 areas (citation: *medina_tunis_heritage.pdf, page 3*). The site described as having an amphitheatre that could hold 35,000 spectators is the **Amphitheatre of El Jem**, which is noted in the document *el_jem_heritage.pdf, page 1*.  \n\nNo additional details or assumptions were used, as all information is explicitly derived from the provided sources.",
+            "selected_agents": [
+                "documents"
+            ],
+            "execution_time": 24.467,
+            "error": null
+        }
+    },
+    {
+        "id": "unanswerable_event_001",
+        "question": "What concerts are scheduled at the Amphitheatre of El Jem next month?",
+        "expected_sources": [],
+        "required_sources": [],
+        "answerable": false,
+        "classic_rag": {
+            "answer": "I don't have enough information in the available documents to answer this question.",
+            "sources": [],
+            "retrieved_chunks": [
+                {
+                    "id": "el_jem_heritage.pdf_p4_c1",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 4,
+                    "score": 0.7321,
+                    "rerank_score": null
+                },
+                {
+                    "id": "el_jem_heritage.pdf_p3_c3",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 3,
+                    "score": 0.7283,
+                    "rerank_score": null
+                },
+                {
+                    "id": "el_jem_heritage.pdf_p3_c0",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 3,
+                    "score": 0.6997,
+                    "rerank_score": null
+                },
+                {
+                    "id": "el_jem_heritage.pdf_p5_c1",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 5,
+                    "score": 0.6989,
+                    "rerank_score": null
+                },
+                {
+                    "id": "el_jem_heritage.pdf_p4_c3",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 4,
+                    "score": 0.6968,
+                    "rerank_score": null
+                }
+            ],
+            "reranked_chunks": [
+                {
+                    "id": "el_jem_heritage.pdf_p5_c1",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 5,
+                    "score": 0.6989,
+                    "rerank_score": -3.3827483654022217
+                },
+                {
+                    "id": "el_jem_heritage.pdf_p4_c3",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 4,
+                    "score": 0.6968,
+                    "rerank_score": -4.322497844696045
+                },
+                {
+                    "id": "el_jem_heritage.pdf_p4_c1",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 4,
+                    "score": 0.7321,
+                    "rerank_score": -4.57908296585083
+                }
+            ],
+            "final_context": [
+                {
+                    "id": "el_jem_heritage.pdf_p5_c1",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 5,
+                    "score": 0.6989,
+                    "rerank_score": -3.3827483654022217
+                },
+                {
+                    "id": "el_jem_heritage.pdf_p4_c3",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 4,
+                    "score": 0.6968,
+                    "rerank_score": -4.322497844696045
+                },
+                {
+                    "id": "el_jem_heritage.pdf_p4_c1",
+                    "source": "el_jem_heritage.pdf",
+                    "page": 4,
+                    "score": 0.7321,
+                    "rerank_score": -4.57908296585083
+                }
+            ],
+            "execution_time": 7.06,
+            "error": null
+        },
+        "agentic_system": {
+            "answer": "I could not verify a reliable answer using the available sources. Please try again later.",
+            "selected_agents": [
+                "web"
+            ],
+            "execution_time": 71.575,
+            "error": null
+        }
+    }
+]
