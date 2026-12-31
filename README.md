@@ -5,14 +5,9 @@ An intelligent tourism assistant that combines **Retrieval-Augmented Generation 
 The project implements two approaches to knowledge-based question answering: a traditional Classic RAG system and a Full Agentic System orchestrated using LangGraph. It also includes a testing suite and an evaluation framework to assess system functionality and compare the two approaches.
 
 ---
-
 ## Demo
 
-Watch the TuniGuide AI demonstration to see the application interface, conversational capabilities, and agentic workflow in action.
-
-[![TuniGuide AI Demo](https://img.youtube.com/vi/yuX5MkXQbdE/maxresdefault.jpg)](https://youtu.be/yuX5MkXQbdE)
-
-**[▶ Watch the full demo on YouTube](https://youtu.be/yuX5MkXQbdE)**
+🎥 **[Watch TuniGuide AI — Full Project Demonstration](https://youtu.be/yuX5MkXQbdE)**
 
 
 ---
