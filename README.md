@@ -310,37 +310,14 @@ Stores cultural events associated with heritage sites.
 | `event_year` | INTEGER | NOT NULL | Event year |
 | `event_type` | TEXT | NOT NULL | Event category |
 
-### Entity Relationship Diagram
+### Database UML Diagram
 
-```mermaid
-erDiagram
-    HERITAGE_SITES ||--o{ VISITOR_STATISTICS : has
-    HERITAGE_SITES ||--o{ CULTURAL_EVENTS : hosts
+The following diagram illustrates the database structure, including
+the primary keys, foreign keys, and relationships between the tables.
 
-    HERITAGE_SITES {
-        INTEGER site_id PK
-        TEXT site_name UK
-        TEXT location
-        INTEGER unesco_inscription_year
-        TEXT short_description
-    }
+![TuniGuide AI Database UML Diagram](images/database-uml.png)
 
-    VISITOR_STATISTICS {
-        INTEGER statistic_id PK
-        INTEGER site_id FK
-        INTEGER year
-        INTEGER visitor_count
-        TEXT data_note
-    }
-
-    CULTURAL_EVENTS {
-        INTEGER event_id PK
-        INTEGER site_id FK
-        TEXT event_name
-        INTEGER event_year
-        TEXT event_type
-    }
-```
+**Figure: UML class diagram of the TuniGuide AI database.**
 
 ### Relationships
 
